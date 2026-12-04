@@ -48,17 +48,23 @@ body {
   display: none !important;
 }
 
-#photo {
-  position: absolute;
-  max-width: none;
-  pointer-events: none;
-}
-
 #zone {
   position: absolute;
+  overflow: hidden;
   border: 1px solid #ffffff;
+  box-sizing: border-box;
   pointer-events: none;
   z-index: 2;
+  background: #000000;
+}
+
+#photo {
+  position: absolute;
+  display: block;
+  max-width: none;
+  max-height: none;
+  pointer-events: none;
+  image-rendering: auto;
 }
 
 #hint {
@@ -137,6 +143,18 @@ body {
   width: 40%;
   height: 4px;
   background: #ffffff;
+}
+
+#brand {
+  position: fixed;
+  z-index: 6;
+  right: calc(12px + env(safe-area-inset-right, 0px));
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  width: 64px;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 body:has(.page) {

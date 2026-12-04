@@ -13,16 +13,25 @@
   </head>
   <body>
     <main id="stage">
-      <img id="photo" alt="" draggable="false" hidden />
-      <div id="zone" aria-hidden="true"></div>
+      <div id="zone">
+        <img id="photo" alt="" draggable="false" hidden />
+        <div id="dot" hidden></div>
+      </div>
       <p id="hint">Tap inside the frame.</p>
-      <div id="dot" hidden></div>
       <p id="error" hidden>読み込めません</p>
       <a id="credit" href="credits.html">出典</a>
       <div id="bar" hidden>
         <span></span>
       </div>
     </main>
+    <img
+      id="brand"
+      src="assets/kosukuma-bear.png"
+      alt="株式会社こすくま"
+      width="360"
+      height="247"
+      draggable="false"
+    />
     <script src="js/photos.js"></script>
     <script src="js/app.js"></script>
   </body>
