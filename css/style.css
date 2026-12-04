@@ -1,0 +1,171 @@
+@font-face {
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/NotoSansJP-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/NotoSansJP-Bold.woff2") format("woff2");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #000000;
+  color: #ffffff;
+  font-family: "Noto Sans JP", sans-serif;
+  font-weight: 400;
+}
+
+body {
+  overflow: hidden;
+  touch-action: none;
+  overscroll-behavior: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#stage {
+  position: relative;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background: #000000;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+#photo {
+  position: absolute;
+  max-width: none;
+  pointer-events: none;
+}
+
+#zone {
+  position: absolute;
+  border: 1px solid #ffffff;
+  pointer-events: none;
+  z-index: 2;
+}
+
+#hint {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  margin: 0;
+  text-align: center;
+  color: #ffffff;
+  font-family: "Noto Sans JP", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  letter-spacing: 0;
+  pointer-events: none;
+  z-index: 4;
+}
+
+#dot {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 50%;
+  background: #f01015;
+  pointer-events: none;
+  z-index: 3;
+}
+
+#error {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  margin: 0;
+  text-align: center;
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.4;
+  z-index: 4;
+}
+
+#credit {
+  position: absolute;
+  top: 12px;
+  left: 16px;
+  z-index: 5;
+  color: #ffffff;
+  background: transparent;
+  font-size: 14px;
+  line-height: 1;
+  text-decoration: none;
+  padding: 6px 0;
+}
+
+#bar {
+  position: absolute;
+  height: 4px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+#bar::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 1px;
+  height: 2px;
+  background: #ffffff;
+}
+
+#bar span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 40%;
+  height: 4px;
+  background: #ffffff;
+}
+
+body:has(.page) {
+  height: auto;
+  overflow: auto;
+  touch-action: pan-y;
+}
+
+.page {
+  min-height: 100dvh;
+  padding: 32px 20px 48px;
+}
+
+.page h1 {
+  margin: 0 0 24px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.page p,
+.page li {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.page a {
+  color: #ffffff;
+}
+
+.page ul {
+  padding-left: 1.2em;
+}
